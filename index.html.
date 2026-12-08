@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcards de Programação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Flashcards de Programação</h1>
+    </header>
+    <section class="container">
+      <article class="card">
+        <h3>HTML</h3>
+        <p>O que é o HTML?</p>
+        <details>
+          <summary>Ver resposta</summary>
+          <p>O HTML é uma linguagem de marcação utilizada para estruturar o conteúdo de páginas web.</p>
+        </details>
+      </article>
+      <article class="card">
+        <h3>CSS</h3>
+        <p>Para que serve o CSS?</p>
+        <details>
+          <summary>Ver resposta</summary>
+          <p>O CSS é usado para estilizar elementos HTML, definindo cores, fontes, tamanhos e layouts.</p>
+        </details>
+      </article>
+      <article class="card">
+        <h3>JavaScript</h3>
+        <p>Qual sua função?</p>
+        <details>
+          <summary>Ver resposta</summary>
+          <p>O JavaScript adiciona interatividade e dinamismo às páginas web.</p>
+        </details>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p>Projeto desenvolvido para estudar programação.</p>
+  </footer>
+</body>
+</html>
